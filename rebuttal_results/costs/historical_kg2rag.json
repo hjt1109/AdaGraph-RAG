@@ -1,0 +1,15 @@
+{
+  "n": 12576,
+  "offline_build_seconds": 216957,
+  "online_prediction_loop_seconds": 31889,
+  "amortized_build_seconds_per_question": 17.251669847328245,
+  "online_loop_seconds_per_question": 2.5357029262086512,
+  "build_plus_online_loop_seconds_per_question": 19.787372773536894,
+  "note": "Same output directory; loop durations exclude model loading and setup; total cost amortized over this evaluation, not universal query cost. No usage telemetry.",
+  "dataset": "2wikimultihopqa",
+  "run_id": "kg2rag_same_run_cost.json",
+  "offline_llm_calls": null,
+  "offline_input_tokens": null,
+  "offline_output_tokens": null,
+  "musique_offline_build_seconds": null
+}

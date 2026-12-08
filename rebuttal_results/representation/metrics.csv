@@ -1,0 +1,5 @@
+dataset,variant,paired_n,answer_em,answer_precision,answer_recall,answer_f1,retrieval_title_precision,retrieval_title_recall,retrieval_title_f1,supporting_fact_precision,supporting_fact_recall,supporting_fact_f1,final_context_size,planning_protocol,support_unit,max_evidence_units_K
+musique,Sentences_only,60,0.26666666666666666,0.4055555555555556,0.40611111111111114,0.3856593406593406,0.24833333333333332,0.95,0.3893162393162392,0.24833333333333332,0.95,0.3893162393162392,10.0,dataset_decomposition_assisted,paragraph,10
+musique,Triples_selected_sources,60,0.25,0.3415469348659003,0.33597222222222217,0.3184490740740741,,,,,,,,dataset_decomposition_assisted,paragraph,10
+2wikimultihopqa,Sentences_only,60,0.36666666666666664,0.4430555555555556,0.46416666666666667,0.4474074074074074,0.6203571428571428,0.8583333333333333,0.6750925925925925,0.21305555555555553,0.8291666666666667,0.3344888444888445,8.666666666666666,autonomous,sentence,10
+2wikimultihopqa,Triples_selected_sources,60,0.2833333333333333,0.3386111111111111,0.3427777777777778,0.336984126984127,,,,,,,,autonomous,sentence,10

@@ -1,0 +1,32 @@
+{
+  "scope": "Paired 60-query diagnostics per dataset only; not the subsequent 77/200-query development experiments.",
+  "model": "llama3:8b",
+  "source_files": [
+    {
+      "id": "paired_analysis",
+      "file": "rebuttal_pilot_20261203/paired_analysis.json",
+      "sha256": "f6ad050e55b3483fddb117128c5c9f90cfe1d67ecc8c771f322d207985294129"
+    },
+    {
+      "id": "supplement",
+      "file": "rebuttal_pilot_20261203/supplement/final_metrics_and_usage.json",
+      "sha256": "998c2376d430ad7bca6382579da5bed45133ba676c3de18c591a5c49cdf91474"
+    },
+    {
+      "id": "historical_cost",
+      "file": "rebuttal_cost_audit_20261203/kg2rag_same_run_cost.json",
+      "sha256": "07909b537aa35b029305c5558e67954db7adcbd0271e2edb5deddfc3ef1742e5"
+    }
+  ],
+  "score_units": "EM/P/R/F1 are fractions; differences and confidence intervals ending in pp are percentage points.",
+  "confidence_intervals": "paired percentile bootstrap, 10000 replicates, unadjusted for multiple comparisons; pilot evidence only",
+  "limitations": [
+    "Exactly the same 60 paired IDs per dataset; pilot only, not full-dataset metrics.",
+    "LLM seconds are NOT end-to-end or retrieval latency. Shared upstream cost is explicitly allocated per logical arm.",
+    "Offline construction cost is not included in online logs; use separately audited historical build cost, with its hardware and amortization caveats.",
+    "MuSiQue autonomous comparisons must not borrow historical annotated Full performance.",
+    "KG_as_Context_all is not token-matched and is not a RAS/StepChain reproduction.",
+    "MuSiQue support metrics refer to paragraph-level units, not sentence-level SF.",
+    "Confidence intervals are unadjusted paired bootstrap, not proof of irreplacability."
+  ]
+}

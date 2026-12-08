@@ -23,3 +23,9 @@ results/
 experiments*/
 ablations/
 test20260626.json
+
+# Only curated aggregate rebuttal results are public; raw data stay excluded.
+!rebuttal_results/ablations/
+!rebuttal_results/**/*.json
+!rebuttal_results/**/*.csv
+!rebuttal_results/provenance.json

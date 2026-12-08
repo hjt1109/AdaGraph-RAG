@@ -6,6 +6,6 @@ AdaGraph-RAG combines sequential subquestion retrieval with a query-specific kno
 
 The pipeline consists of question decomposition, embedding-based retrieval and cross-encoder reranking, incremental local graph construction, intermediate-answer propagation, and evidence-grounded answer generation.
 
-This repository contains the original method implementation and its data-loading and evaluation utilities. Datasets, model weights, experiment outputs, ablation runs, baseline runners, and shell scripts are not included. Supply your own dataset and model/service configuration. Optional local triple files can be supplied through the KG directory.
+This repository contains the original method implementation and its data-loading and evaluation utilities, plus [curated aggregate rebuttal results](rebuttal_results/README.md). Datasets, model weights, raw experiment outputs, baseline runners, and shell scripts are not included. Supply your own dataset and model/service configuration. Optional local triple files can be supplied through the KG directory.
 
 Implementation note: this original snapshot supports dataset-provided MuSiQue decompositions when present; it should not be interpreted as an autonomous-planning-only release or a guarantee of reproduction of every paper result.

@@ -1,0 +1,74 @@
+[
+  {
+    "dataset": "musique",
+    "variant": "Full_autonomous",
+    "paired_n": 60,
+    "executed_calls": 6.266666666666667,
+    "shared_upstream_calls": 0.0,
+    "logical_calls": 6.266666666666667,
+    "logical_input_tokens": 6252.433333333333,
+    "logical_output_tokens": 786.55,
+    "logical_llm_seconds": 11.01941505339928,
+    "model_load_seconds": 1.1367982051166667
+  },
+  {
+    "dataset": "musique",
+    "variant": "IRCoT_Llama_adapted",
+    "paired_n": 60,
+    "executed_calls": 4.616666666666666,
+    "shared_upstream_calls": 0.0,
+    "logical_calls": 4.616666666666666,
+    "logical_input_tokens": 11303.9,
+    "logical_output_tokens": 295.6,
+    "logical_llm_seconds": 5.380448793744048,
+    "model_load_seconds": 0.8350857772500001
+  },
+  {
+    "dataset": "musique",
+    "variant": "KG2RAG_Sequential_MMR_adapted",
+    "paired_n": 60,
+    "executed_calls": 2.7333333333333334,
+    "shared_upstream_calls": 0.21666666666666667,
+    "logical_calls": 2.95,
+    "logical_input_tokens": 4618.05,
+    "logical_output_tokens": 132.86666666666667,
+    "logical_llm_seconds": 2.6860558710061015,
+    "model_load_seconds": 0.5334169149666667
+  },
+  {
+    "dataset": "2wikimultihopqa",
+    "variant": "Full_autonomous",
+    "paired_n": 60,
+    "executed_calls": 6.95,
+    "shared_upstream_calls": 0.0,
+    "logical_calls": 6.95,
+    "logical_input_tokens": 3806.3333333333335,
+    "logical_output_tokens": 553.35,
+    "logical_llm_seconds": 8.04607990036408,
+    "model_load_seconds": 1.1931995702
+  },
+  {
+    "dataset": "2wikimultihopqa",
+    "variant": "IRCoT_Llama_adapted",
+    "paired_n": 60,
+    "executed_calls": 4.65,
+    "shared_upstream_calls": 0.0,
+    "logical_calls": 4.65,
+    "logical_input_tokens": 5952.233333333334,
+    "logical_output_tokens": 272.76666666666665,
+    "logical_llm_seconds": 4.6076814316057915,
+    "model_load_seconds": 0.8344111682666665
+  },
+  {
+    "dataset": "2wikimultihopqa",
+    "variant": "KG2RAG_Sequential_MMR_adapted",
+    "paired_n": 60,
+    "executed_calls": 3.2,
+    "shared_upstream_calls": 0.2833333333333333,
+    "logical_calls": 3.4833333333333334,
+    "logical_input_tokens": 2481.25,
+    "logical_output_tokens": 146.83333333333334,
+    "logical_llm_seconds": 2.68079515658319,
+    "model_load_seconds": 0.6284489339166667
+  }
+]

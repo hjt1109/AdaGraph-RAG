@@ -1,0 +1,22 @@
+[
+  {
+    "dataset": "musique",
+    "comparison": "Sentences_only minus Triples_selected_sources",
+    "paired_n": 60,
+    "difference_f1_pp": 6.721026658526657,
+    "ci95_pp": [
+      -6.567969703907206,
+      20.073096637159132
+    ]
+  },
+  {
+    "dataset": "2wikimultihopqa",
+    "comparison": "Sentences_only minus Triples_selected_sources",
+    "paired_n": 60,
+    "difference_f1_pp": 11.042328042328045,
+    "ci95_pp": [
+      -0.0003306878306873692,
+      22.440575396825395
+    ]
+  }
+]
